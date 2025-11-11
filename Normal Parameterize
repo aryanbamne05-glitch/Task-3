@@ -1,0 +1,17 @@
+ // Normal Parameterized Function - Area of Rectangle
+function areaOfRectangle(length, width) {
+  return length * width;
+}
+
+// Test the area function
+console.log("Area of Rectangle:", areaOfRectangle(10, 5)); // Output: 50
+
+
+// Arrow Function - Check Voter Eligibility
+const checkVoterEligibility = (age) => {
+  return age >= 18 ? "Eligible to Vote" : "Not Eligible to Vote";
+};
+
+// Test the voter function
+console.log(checkVoterEligibility(20)); // Output: Eligible to Vote
+console.log(checkVoterEligibility(15)); // Output: Not Eligible to Vote
